@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.digital-clock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.digital-clock div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.3);
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.digital-clock div:hover {
+    transform: translateY(-5px);
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.digital-clock span {
+    font-size: 70px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.digital-clock .time {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #00d2ff;
+    margin-top: 5px;
+}
+
+@media screen and (max-width: 768px) {
+    .digital-clock {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .digital-clock div {
+        width: 120px;
+        height: 120px;
+    }
+
+    .digital-clock span {
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .digital-clock {
+        flex-direction: column;
+        width: 90%;
+        gap: 10px;
+    }
+
+    .digital-clock div {
+        width: 100%;
+        height: 100px;
+    }
+}
